@@ -1,15 +1,31 @@
 # SGMLXML.net — Brand Identity Guide
 
 **Developer Network**
-*April 2026*
+*v2 — April 2026*
 
 ---
 
 ## Brand Overview
 
-SGMLXML.net is the Developer Network brand for structured content tools, technologies, and expertise. The brand identity centers on the **rearing horse** mark — a legacy graphic tracing back to the founder's family chemical business, where the horse symbolized the real horsepower behind the product. That spirit of power, reliability, and craftsmanship carries forward into SGMLXML.net.
+SGMLXML.net is the Developer Network brand for structured content tools, technologies, and expertise. The brand identity centers on the **rearing horse** — a legacy graphic tracing back to the founder's grandfather's chemical business, where the horse symbolized the real horsepower behind the product. That spirit of power, reliability, and craftsmanship carries forward into SGMLXML.net.
 
 The commercial domain **sgmlxml.com** is a separate property. **SGMLXML.net** is the primary brand identity.
+
+---
+
+## The Horse Mark
+
+The horse has been **vector traced** from the original raster graphic using OpenCV preprocessing and potrace bitmap-to-vector conversion. The result is a fully scalable SVG path that preserves the pen-and-ink character, flowing mane, and powerful rearing pose of the original.
+
+**Rendering treatment:** The horse is rendered at **70% opacity** — a "lightly aged" faded-ink effect that evokes the heritage and history behind the mark. This is not a decorative choice; it's a deliberate nod to the graphic's origins as an ink stamp from a family business.
+
+**Key principles:**
+
+- The horse is a **standalone silhouette** — no container, frame, or background shape required
+- Always rendered at **70% opacity** (`opacity="0.7"`) regardless of color or background
+- The horse faces left with front legs raised (rearing/rampant heraldic pose)
+- Minimum display size: 32px wide
+- The standalone vector file `horse-vector-standalone.svg` contains the raw traced path for developer use
 
 ---
 
@@ -20,119 +36,119 @@ The brand palette is rooted in a steel blue-to-navy gradient, evoking profession
 | Role | Name | Hex | Usage |
 |------|------|-----|-------|
 | Primary Dark | Dark Navy | `#1A2736` | Deep backgrounds, footers |
-| Primary | Brand Navy | `#2D3E54` | Primary brand color, icon background, text |
+| Primary | Brand Navy | `#2D3E54` | Primary brand color, horse fill, text |
 | Secondary | Steel Blue | `#3A5068` | Gradient top, headers, navbar |
 | Tertiary | Light Steel | `#4A6278` | Hover states, secondary elements |
 | Accent | Accent Blue | `#5A8AB5` | Links, highlights, CTAs |
 | Neutral | Mid Gray | `#6B7D8D` | Subheadings, secondary text |
 | Light | Light Gray | `#E8ECF0` | Dividers, subtle backgrounds |
-| Base | White | `#FFFFFF` | Backgrounds, icon container |
+| Base | White | `#FFFFFF` | Backgrounds |
 
-**Gradient usage:** The primary brand gradient runs top-to-bottom from Steel Blue (`#3A5068`) to Brand Navy (`#2D3E54`). This is used on the icon outer frame, navbar, and hero sections.
+**Gradient:** The primary gradient runs top-to-bottom from Steel Blue (`#3A5068`) to Brand Navy (`#2D3E54`). Used on the navbar and hero sections.
 
 ---
 
-## The Horse Mark
+## Typography
 
-The rearing horse is the core identity element. It always appears inside a **white rounded-rectangle container**, which itself sits within a navy/steel-blue outer frame. This two-layer structure — colored frame surrounding a white field with the horse — is the fundamental building block of the brand.
+The brand pairs a refined serif display face with a clean sans-serif:
 
-**Key principles:**
+**Display / wordmark:** Cormorant Garamond, 600 weight — an elegant serif with heraldic character that complements the horse mark.
 
-- The horse always appears within its white container — never floating on its own
-- The white container uses generous rounded corners (approximately 20% of the container width)
-- The outer colored frame provides contrast and brand color association
-- Minimum display size: 16×16 pixels
+**Body / tagline:** DM Sans, 400 weight — clean, modern, highly legible at small sizes.
 
-**Source note:** The current horse graphic is a raster image (96×63px). A professional vector trace is recommended for future scalability. All current assets embed the raster original, which renders cleanly at the sizes provided. Replacing the embedded PNG with vector paths in each SVG would make the entire system fully resolution-independent.
+**Fallback stack:** `'Cormorant Garamond', Georgia, serif` and `'DM Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif`
+
+| Element | Font | Weight | Size | Tracking |
+|---------|------|--------|------|----------|
+| Brand name | Cormorant Garamond | 600 | 36px (logo), 24px (navbar) | -0.5px |
+| Tagline | DM Sans | 400 | 13px (logo), 10px (navbar) | +3.5px |
+| Tagline text | — | — | — | All caps |
 
 ---
 
 ## Logo System
 
-### Icon Mark (Square)
+### Icon Mark (Standalone Horse)
 
-The icon mark is the horse in its container, used wherever a compact square identifier is needed.
+The horse silhouette at 70% opacity, used wherever a compact identifier is needed.
 
 | Variant | File | Use Case |
 |---------|------|----------|
-| Color (rounded) | `icon-color-512.svg` | Primary app icon, high-res |
-| Color (rounded) | `icon-color-256.svg` | Medium-size icon |
-| Color (rounded) | `icon-color-128.svg` | Small icon |
-| Black & White | `icon-bw-512.svg` | Print, monochrome contexts |
-| White on transparent | `icon-white-transparent-512.svg` | Overlay on dark photos or backgrounds |
-| Circle | `icon-circle-512.svg` | Social media avatars, circular placements |
+| Navy 512px | `icon-navy-512.svg` | Primary icon, high-res |
+| Navy 256px | `icon-navy-256.svg` | Medium icon |
+| Navy 128px | `icon-navy-128.svg` | Small icon |
+| Navy 64px | `icon-navy-64.svg` | UI icon |
+| Navy 32px | `icon-navy-32.svg` | Minimum size |
+| White 512px | `icon-white-512.svg` | Dark backgrounds, high-res |
+| White 256px | `icon-white-256.svg` | Dark backgrounds, medium |
+| White 128px | `icon-white-128.svg` | Dark backgrounds, small |
+| Black 512px | `icon-black-512.svg` | Monochrome / print |
 
 ### Horizontal Logo (Primary)
 
-The horizontal logo pairs the icon mark with the wordmark to the right. This is the primary logo format for most applications.
+The horse silhouette paired with the Cormorant Garamond wordmark to the right. This is the primary logo format.
 
 | Variant | File | Use Case |
 |---------|------|----------|
-| Color on light | `logo-horizontal-color.svg` | Default — websites, documents, slides |
-| White on dark | `logo-horizontal-white.svg` | Dark backgrounds, dark-mode contexts |
-| Black & White | `logo-horizontal-bw.svg` | Print, fax, single-color reproduction |
+| Color on light | `logo-horizontal-color.svg` | Default — website, docs, slides |
+| White on dark | `logo-horizontal-white.svg` | Dark backgrounds, dark-mode |
+| Black & White | `logo-horizontal-bw.svg` | Print, fax, single-color |
 
 ### Stacked Logo (Vertical)
 
-The stacked logo places the icon above the wordmark, centered. Use for square-format placements.
+Horse above wordmark, centered. For square-format placements.
 
 | Variant | File | Use Case |
 |---------|------|----------|
-| Color | `logo-stacked-color.svg` | Square placements, slides, merch |
+| Color | `logo-stacked-color.svg` | Square placements, slides |
 | White on dark | `logo-stacked-white.svg` | Dark backgrounds |
 | Black & White | `logo-stacked-bw.svg` | Print, monochrome |
 
 ### Wordmark Only
 
-Text-only versions when the icon has already been established in context.
+Text-only versions when the horse has already been established in context.
 
 | Variant | File | Use Case |
 |---------|------|----------|
-| Color | `wordmark-color.svg` | Inline text reference on light bg |
-| White | `wordmark-white.svg` | Inline on dark backgrounds |
+| Color | `wordmark-color.svg` | Light backgrounds |
+| White | `wordmark-white.svg` | Dark backgrounds |
 | Black | `wordmark-black.svg` | Print, monochrome |
 
 ---
 
 ## Special-Purpose Assets
 
-### Navigation Bar
-
 | File | Description |
 |------|-------------|
-| `navbar-banner.svg` | Full-width site header bar matching the current SGMLXML.net website design (800×80) |
-
-### Favicons & App Icons
-
-| File | Size | Purpose |
-|------|------|---------|
-| `favicon.svg` | 32×32 | Browser tab icon |
-| `apple-touch-icon.svg` | 180×180 | iOS home screen |
-
-### Social Media
-
-| File | Size | Purpose |
-|------|------|---------|
-| `og-image-social.svg` | 1200×630 | Open Graph card for Twitter, LinkedIn, Facebook link previews |
+| `navbar-banner.svg` | Full-width site header bar (800×72) with gradient background |
+| `favicon.svg` | Browser tab icon (32×21) |
+| `og-image-social.svg` | Open Graph card for social link previews (1200×630) |
+| `horse-vector-standalone.svg` | Raw traced horse path — for developers to embed |
 
 ---
 
-## Typography
+## Developer Notes
 
-The wordmark uses a system font stack optimized for cross-platform consistency:
+The horse is a single SVG `<path>` element inside a transform group. To embed it in any context:
 
-**Primary stack:** `'SF Pro Display', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif`
+```svg
+<svg viewBox="0 0 960 630" width="YOUR_WIDTH" height="YOUR_HEIGHT">
+  <g transform="translate(0,630) scale(0.1,-0.1)"
+     fill="#2d3e54" stroke="none" opacity="0.7">
+    <path d="[path data from horse-vector-standalone.svg]"/>
+  </g>
+</svg>
+```
 
-| Element | Weight | Size | Tracking |
-|---------|--------|------|----------|
-| Brand name ("SGMLXML.net") | Bold (700) | 38px (logo), 26px (navbar) | -0.5px |
-| Tagline ("Developer Network") | Regular (400) | 15px (logo), 12px (navbar) | +2px |
+The coordinate system uses potrace's convention: the path data lives in a 9600×6300 space, scaled down by 0.1 and y-flipped via the transform. The `viewBox="0 0 960 630"` gives you a clean coordinate space to work with.
+
+To change the color, change `fill`. To adjust the fade, change `opacity`. The 70% value is the brand standard.
 
 ---
 
 ## Clear Space & Minimum Size
 
-**Clear space:** Maintain a minimum clear zone around the logo equal to the height of the icon mark on all sides. No other graphic elements, text, or edges should intrude into this zone.
+**Clear space:** Maintain a zone equal to 25% of the horse's width on all sides.
 
 **Minimum sizes:**
 
@@ -140,8 +156,7 @@ The wordmark uses a system font stack optimized for cross-platform consistency:
 |-------|---------------|
 | Horizontal logo | 200px |
 | Stacked logo | 120px |
-| Icon mark | 32px |
-| Favicon | 16px |
+| Horse mark | 32px |
 
 ---
 
@@ -149,39 +164,40 @@ The wordmark uses a system font stack optimized for cross-platform consistency:
 
 ### Do
 
-- Use the rounded-square icon as the primary mark
-- Maintain the white container around the horse at all times
-- Use the color version on light or neutral backgrounds
-- Use the white version on navy, dark, or photographic backgrounds
-- Use SVG format wherever possible for crisp rendering at any size
-- Maintain the aspect ratio — never stretch or compress
+- Render the horse at 70% opacity — this is the brand standard
+- Use navy (`#2d3e54`) on light backgrounds, white on dark
+- Pair the horse with the Cormorant Garamond wordmark
+- Use SVG format for crisp rendering at all sizes
+- Maintain the aspect ratio (960:630)
 
 ### Don't
 
-- Remove the white container from around the horse
-- Place the horse directly on a colored or photographic background without its container
-- Stretch, skew, rotate, or distort the logo
-- Place on busy, patterned, or color-conflicting backgrounds
-- Alter the brand colors or substitute new colors
-- Add drop shadows, glows, bevels, or other effects
-- Use the icon below 16×16px
+- Render the horse at full 100% opacity in brand contexts
+- Place the horse inside a container, frame, or badge shape
+- Stretch, skew, rotate, or distort the silhouette
+- Place on busy or patterned backgrounds that compete with the detail
+- Alter the traced paths — the horse is a direct trace of the family original
+- Use below 32px wide — the ink detail becomes illegible
 - Recreate the wordmark in a different typeface
 
 ---
 
 ## File Inventory
 
-All 19 assets are delivered as SVG files in the accompanying `sgmlxml-brand-assets.zip`:
+22 SVG assets in `sgmlxml-brand-assets-v2.zip`:
 
 ```
-sgmlxml-brand-assets/
+sgmlxml-brand-assets-v2/
 ├── Icons
-│   ├── icon-color-512.svg
-│   ├── icon-color-256.svg
-│   ├── icon-color-128.svg
-│   ├── icon-bw-512.svg
-│   ├── icon-white-transparent-512.svg
-│   └── icon-circle-512.svg
+│   ├── icon-navy-512.svg
+│   ├── icon-navy-256.svg
+│   ├── icon-navy-128.svg
+│   ├── icon-navy-64.svg
+│   ├── icon-navy-32.svg
+│   ├── icon-white-512.svg
+│   ├── icon-white-256.svg
+│   ├── icon-white-128.svg
+│   └── icon-black-512.svg
 ├── Horizontal Logos
 │   ├── logo-horizontal-color.svg
 │   ├── logo-horizontal-white.svg
@@ -197,22 +213,10 @@ sgmlxml-brand-assets/
 ├── Special Purpose
 │   ├── navbar-banner.svg
 │   ├── favicon.svg
-│   ├── apple-touch-icon.svg
-│   └── og-image-social.svg
+│   ├── og-image-social.svg
+│   └── horse-vector-standalone.svg
 ```
 
 ---
 
-## Future Recommendations
-
-1. **Vector trace of the horse:** Commission a professional SVG vector trace of the rearing horse from the highest-quality source available. This will allow fully resolution-independent logos at any size, including large-format print, signage, and embroidery.
-
-2. **PNG rasterization:** Once vector paths are in place, generate PNG exports at standard sizes (16, 32, 48, 64, 128, 180, 192, 256, 512, 1024px) for contexts that don't support SVG.
-
-3. **ICO file:** Create a multi-resolution `.ico` file combining 16, 32, and 48px PNGs for legacy browser favicon support.
-
-4. **Brand font licensing:** If a distinctive display typeface is desired beyond the system stack, consider licensing a font that reinforces the technical-yet-approachable character of the brand.
-
----
-
-*SGMLXML.net Brand Guide · Generated April 2026*
+*SGMLXML.net Brand Guide v2 · Vector-traced horse at 70% opacity · April 2026*
